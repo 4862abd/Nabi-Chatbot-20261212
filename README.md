@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 나비 — 사내 업무 Multi-Agent 시스템
 
 사내 규정 검색, 한결테크 서식 10종의 대화형 PDF 작성, Gmail 업무를 한 채팅에서 처리한다. 검증 범위는 각 단계 기록을 따른다.
@@ -172,3 +173,6 @@ DB 상태 API는 http://127.0.0.1:8000/health/dbcheck 이다. DB 일부가 준�
 구현 참고: [FastAPI 설정](https://fastapi.tiangolo.com/advanced/settings/), [FastAPI CORS](https://fastapi.tiangolo.com/tutorial/cors/), [Vite 시작 안내](https://vite.dev/guide/). 이 문서의 실행 예시는 현재 프로젝트 파일에 맞춰 작성했다.
 
 키·설정 참고: [OpenAI 키 보관 안내](https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety), [Pydantic Settings](https://pydantic.dev/docs/validation/latest/concepts/pydantic_settings/). 키 등록은 실제 API 호출/인증 확인과 구분한다.
+=======
+README
+>>>>>>> 6bbb299bb3f1adceed0445ac6af0b59396d256fa
