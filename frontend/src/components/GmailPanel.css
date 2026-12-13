@@ -1,0 +1,30 @@
+.gmail-panel {
+  width: min(100%, 920px);
+  margin: 1.5rem auto;
+  padding: 1.25rem;
+  border: 1px solid #dbe4f0;
+  border-radius: 1rem;
+  background: #fff;
+}
+.gmail-section {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: .75rem;
+  background: #f6f8fb;
+}
+.gmail-actions { display: flex; flex-wrap: wrap; gap: .6rem; align-items: end; }
+.gmail-compose, .gmail-compose label, .gmail-results li { display: grid; gap: .45rem; }
+.gmail-compose input:not([type="checkbox"]), .gmail-compose textarea, .gmail-actions input {
+  width: 100%;
+  padding: .65rem;
+  border: 1px solid #c9d4e3;
+  border-radius: .55rem;
+  font: inherit;
+}
+.gmail-compose .gmail-checkbox { display: flex; gap: .45rem; align-items: center; }
+.gmail-results { display: grid; gap: .75rem; padding: 0; list-style: none; }
+.gmail-results button { justify-self: start; text-align: left; }
+.gmail-draft { overflow-wrap: anywhere; padding: .75rem; margin: .75rem 0; background: #fff; border-radius: .55rem; }
+.gmail-draft dd { margin: 0 0 .4rem; }
+.gmail-message-body { white-space: pre-wrap; overflow-wrap: anywhere; }
+.gmail-panel [role="alert"] { color: #b42318; }
